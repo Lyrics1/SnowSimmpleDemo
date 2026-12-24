@@ -1,0 +1,14 @@
+CarConcept 3D model
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Based on a public domain concept car model by Unity Fan (CC0).
+Modified and converted for glTF by Eric Chadwick and Darmstadt Graphics Group GmbH.
+
+Copyright (c) 2024 Darmstadt Graphics Group GmbH
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Modifications in this project (VELORA · 曜境):
+- Meshopt geometry compression and WebP texture compression
+- Removal of original third-party emissive logo maps; replacement with original VELORA badge and license plate graphics generated at runtime
+- Custom vehicle paint, glass, leather, trim, rim and ambient-lighting parameters
+- Procedurally modeled forged wheel rim faces, aerodynamic package parts and roof lidar module
